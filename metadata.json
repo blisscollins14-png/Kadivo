@@ -1,0 +1,6 @@
+{
+  "name": "KARDIVO",
+  "description": "International digital gift card marketplace. Give More. Experience More.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
